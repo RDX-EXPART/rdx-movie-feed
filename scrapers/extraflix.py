@@ -20,7 +20,7 @@ FALLBACK_MIRRORS = [
     "https://e15.extraflix.mobi",
     "https://e13.extraflix.mobi",
     "https://extraflix.mobi",
-    "https://extraflix.pw",
+    "https://extraflix.foo",
 ]
 
 
